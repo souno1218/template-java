@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+buildSrc/.gradle/
+buildSrc/build/
+!gradle/wrapper/gradle-wrapper.jar
+# IDE
+.idea/
+*.iml
+.vscode/
+out/
+# tools/quality の出力
+/review.md
+/review-*.md
+__pycache__/
+.pytest_cache/
+# その他
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
